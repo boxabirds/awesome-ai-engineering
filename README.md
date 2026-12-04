@@ -62,6 +62,7 @@ Try out open source models instantly.
 - Together.ai: Serverless LLM / multimodal inference
 - Lambda Labs: Manual rental of GPUs / clusters
 - Beam.cloud: Serverless generative AI fast standup
+- [Apidly](https://apidly.com): AI developer platform to build, deploy and serve AI, with GPU servers billed per second
 - Runpod
 - [Cloudflare Workers AI](https://blog.cloudflare.com/workers-ai)
 - Coreweave: autoscale GPU + Serverless (knative)
