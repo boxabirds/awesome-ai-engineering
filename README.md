@@ -247,6 +247,7 @@ Try out open source models instantly.
 - [Leda](https://github.com/elder-plinius/Leda)
 - [Devon](https://github.com/entropy-research/Devon) open source pair programmer
 - [HuggingFace Agents](https://huggingface.co/docs/transformers/main/en/agents)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Analytics
 - [Agent Ops](https://github.com/AgentOps-AI/agentops)
